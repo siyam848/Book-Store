@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-repeat: no-repeat;
+}
+body {
+    background-color: #FFF1F1;
+     font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* navbar start */
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    margin: 20px auto;
+
+}
+
+.nav-menu{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+
+}
+
+.nav-search-div{
+    position: relative;
+}
+ 
+.search-icon{
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+.nav-input{
+    border-radius: 20px;
+    padding: 6px;
+}
+
+/* navbar end */
+main{
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* hero section start */
+
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+.hero-heading{
+    font-size: 72px;
+}
+
+.hero-paragraph{
+    font-size: 24;
+}
+
+.shop-now{
+padding: 6px;
+border-radius: 50px;
+background-color: transparent;
+display: block;
+margin: 0 auto;
+
+}
+/* hero section end */
